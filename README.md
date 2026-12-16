@@ -1,34 +1,37 @@
 <h1 align="center">Jeffrey Entekume</h1>
-<p align="center"><b>AI product engineer: I build AI agents that move real money, and the systems that keep them safe.</b></p>
+<p align="center"><b>AI product engineer: I build AI agents and the production systems that make them safe to trust with real users and real money.</b></p>
 <p align="center">TypeScript · Python · NestJS · Next.js · LangGraph · Gemini · Postgres · Redis/Valkey · Docker</p>
 
 ---
 
 ### What I do
 
-I'm the lead engineer on **[Ubiqqo](https://ubiqqo.com)**, a WhatsApp trading desk run by an AI agent. Customers chat to buy and sell crypto, sell gift cards and get paid in naira. I own the whole stack, from the model's prompt down to the payout ledger.
+I take products from idea to production across the whole stack: the AI layer, the backend that keeps it honest, the interface people use, and the infrastructure it runs on. I usually own a system end to end and work across several teams at once.
 
-- **AI agents in production.** A tool-using agent (LangGraph and Gemini) that reads photos and voice notes, works out what the customer means, and calls about 30 backend tools to quote, trade and pay out. It runs behind guardrails so the model can't invent a rate, a fee or an outcome.
-- **Evals and token budgets.** Eval suites built from real conversations; per-turn token and cost tracking; prompt caching and trimmed tool output to fit more customers into the same model quota.
-- **Money that adds up.** A double-entry ledger, payout rails across several payment providers with fallback, reconciliation and balance alerts.
-- **Trust and compliance.** KYC and AML with switchable identity providers, step-up 2FA, maker-checker approvals, named permissions, and audit logs on every sensitive action.
-- **Shipping safely.** Blue-green deploys with instant rollback, queue workers that only run on the live colour, and expand-then-contract database migrations.
-- **Load and reliability.** k6 and Grafana load tests against a copy of production with the real model. That work found the true ceiling (the model's token quota, not our servers) and moved the bottlenecks out of the way.
-- **The product around it.** The staff admin app (Next.js), the marketing site and the WhatsApp flows, designed and built end to end.
+- **AI agents in production.** Tool-using agents that read text, photos and voice, work out what a person means, and act through real backend tools. Guardrails keep the model from inventing a number or an outcome.
+- **Evals and cost control.** Eval suites built from real conversations, per-turn token and cost tracking, and prompt caching, so quality and spend are measured, not guessed.
+- **Fintech-grade backends.** Double-entry ledgers, payouts across several providers with fallback, reconciliation, KYC/AML, step-up 2FA, maker-checker approvals and audit trails.
+- **Shipping without fear.** Blue-green deploys with instant rollback, safe database migrations, and load tests against a copy of production to find the real ceiling before users do.
+- **Interfaces people enjoy.** Admin apps, dashboards and marketing sites in Next.js, from design to shipped product.
+
+### Selected work
+
+- **Conversational trading desk:** a WhatsApp AI agent that quotes, trades crypto and gift cards, and pays out in naira, with compliance and a staff console behind it. *(Lead engineer.)*
+- **[Technest project]:** _one line on what you built and why it mattered._
+- **[83 Compass project]:** _one line on what you built and why it mattered._
 
 ### How I work
 
 - Ship small, test first, and measure before and after.
 - Treat the model as a component to be tested, not magic.
-- Every change starts as an issue, and every risky action has a second pair of eyes and an audit trail.
+- Every risky action gets a second pair of eyes and an audit trail.
 
 ### Stack
 
 **AI:** LangGraph, LangChain, Gemini, tool calling, evals, multimodal input (images and voice)
 **Backend:** NestJS, Node.js, Prisma, PostgreSQL, BullMQ, Valkey/Redis, FastAPI
 **Frontend:** Next.js, React, TypeScript, Tailwind, Framer Motion
-**Infra:** Docker, Caddy, DigitalOcean, GitHub Actions, Cloudflare, k6, Prometheus, Grafana
-**Integrations:** WhatsApp Cloud API, payments and payouts, crypto custody, KYC/AML providers
+**Infra:** Docker, Caddy, DigitalOcean, AWS, GitHub Actions, Cloudflare, k6, Prometheus, Grafana
 
 ### Reach me
 
